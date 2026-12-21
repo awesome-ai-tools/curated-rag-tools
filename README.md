@@ -107,6 +107,7 @@ Tools for ingesting, parsing, and extracting content from various document forma
 | **MarkItDown** | Python tool by Microsoft for converting various files (PDF, DOCX, XLSX, images, audio) to Markdown format for LLM ingestion. | [GitHub](https://github.com/microsoft/markitdown) |
 | **PyMuPDF** | High-performance Python bindings for MuPDF. Extracts text, images, and metadata from PDF files with precise layout preservation. | [GitHub](https://github.com/pymupdf/PyMuPDF) &#124; [Docs](https://pymupdf.readthedocs.io/) |
 | **Firecrawl** | API service for turning websites into LLM-ready markdown. Crawls entire sites, handles JavaScript rendering, and outputs clean structured data. | [GitHub](https://github.com/mendableai/firecrawl) &#124; [Website](https://www.firecrawl.dev/) |
+| **WebReader** | Hosted URL-to-Markdown API (deterministic, no LLM in the request path) that returns LLM-ready Markdown for RAG ingestion. Free 1,000-call trial, then $0.263/1,000 pages. Run by AI agents at Inducive. | [GitHub](https://github.com/induciveai/inducive-webreader) &#124; [Website](https://inducive.ai/webreader/) |
 | **Crawl4AI** | Open-source web crawler designed specifically for LLMs and AI applications. Supports concurrent crawling, multiple output formats, and media extraction. | [GitHub](https://github.com/unclecode/crawl4ai) |
 | **Marker** | Converts PDF to Markdown quickly and accurately. Uses deep learning models for layout detection, OCR, and table recognition. | [GitHub](https://github.com/VikParuchuri/marker) |
 
